@@ -33,10 +33,6 @@ Users should be able to:
 
 *(Note: Double-check and update these image paths based on your actual project directory structure)*
 
-### Links
-
-- Solution URL: [Add your Frontend Mentor solution URL here]
-- Live Site URL: [Add your live site URL here (e.g., GitHub Pages, Netlify, Vercel)]
 
 ## My process
 
